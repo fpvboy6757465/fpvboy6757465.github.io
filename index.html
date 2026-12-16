@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4efe4" />
+    <meta
+      name="description"
+      content="Портфолио fpvboy6757465: FinTrack — офлайн-трекер финансов, Pulse — клиент Hacker News с кэшем и пагинацией, tgmod — Telegram-клиент на Kotlin/TDLib с модами."
+    />
+    <title>source. — портфолио · FinTrack, Pulse, tgmod</title>
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+    <header class="site-header" id="top">
+      <div class="wrap site-header__inner">
+        <a class="wordmark" href="#top" aria-label="source. — наверх">
+          source<span>.</span>
+        </a>
+        <nav class="site-nav" aria-label="Основная навигация">
+          <a href="#projects">Проекты</a>
+          <a href="#approach">Подход</a>
+          <a href="#quality">Качество</a>
+          <a class="site-nav__ext" href="https://github.com/fpvboy6757465" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- HERO -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__glow" aria-hidden="true"></div>
+        <div class="wrap hero__grid">
+          <div class="hero__copy">
+            <p class="eyebrow reveal">Портфолио · 3 проекта · 2026</p>
+            <h1 id="hero-title" class="hero__title reveal">
+              Продукты, которые решают задачу,<br />
+              а не <span class="hl hl--lime">демонстрируют стек</span>.
+            </h1>
+            <p class="hero__lead reveal">
+              Проектирую и довожу до поставки: от чистого домена и тестируемых данных
+              до Docker, CI и README, по которому проект запускается одной командой.
+              Ниже — три самостоятельных продукта: финтех-PWA, клиент публичного API
+              и нативный Telegram-клиент с модами.
+            </p>
+            <div class="hero__actions reveal">
+              <a class="btn btn--dark" href="#projects">Смотреть проекты <span aria-hidden="true">↓</span></a>
+              <a class="btn btn--ghost" href="https://github.com/fpvboy6757465" target="_blank" rel="noopener noreferrer">Профиль на GitHub ↗</a>
+            </div>
+            <dl class="hero__stats reveal" aria-label="Ключевые цифры">
+              <div>
+                <dt>Проекта</dt>
+                <dd>03</dd>
+              </div>
+              <div>
+                <dt>Unit-тестов</dt>
+                <dd>114</dd>
+              </div>
+              <div>
+                <dt>E2E-сценариев</dt>
+                <dd>08</dd>
+              </div>
+              <div>
+                <dt>Стоимость хостинга</dt>
+                <dd>0 ₽</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="hero__visual reveal" aria-label="Превью проектов" role="img">
+            <figure class="float-card float-card--back">
+              <img src="./assets/shots/pulse-feed.png" alt="" width="1440" height="1720" />
+            </figure>
+            <figure class="float-card float-card--front">
+              <img src="./assets/shots/fintrack-dashboard.png" alt="" width="1440" height="1690" />
+            </figure>
+            <figure class="float-card float-card--mini">
+              <img src="./assets/shots/tgmod-demo.png" alt="" width="1280" height="620" />
+            </figure>
+            <span class="float-tag float-tag--one" aria-hidden="true">offline-first</span>
+            <span class="float-tag float-tag--two" aria-hidden="true">Kotlin · TDLib</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- APPROACH -->
+      <section class="approach" id="approach" aria-labelledby="approach-title">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <p class="eyebrow">Подход</p>
+            <h2 id="approach-title">Три правила, по которым собран каждый проект</h2>
+          </div>
+          <div class="cards-3">
+            <article class="principle reveal">
+              <span class="principle__num">01</span>
+              <h3>Польза важнее витрины</h3>
+              <p>
+                FinTrack отвечает на вопрос «сколько я сохранил и куда ушли деньги»,
+                Pulse экономит запросы к API и работает в метро, tgmod расширяется
+                модами без пересборки ядра. Фичи выбраны под сценарий, а не под резюме.
+              </p>
+            </article>
+            <article class="principle reveal">
+              <span class="principle__num">02</span>
+              <h3>Домен отделён от инфраструктуры</h3>
+              <p>
+                Аналитика 50/30/20, нормализация ответов HN и TTL-кэш — чистые функции
+                без React, сети и браузера. Их можно перенести в другое приложение и
+                проверить unit-тестами за миллисекунды.
+              </p>
+            </article>
+            <article class="principle reveal">
+              <span class="principle__num">03</span>
+              <h3>Готовность к поставке — часть задачи</h3>
+              <p>
+                У каждого проекта есть осмысленная git-история с ветками и merge-коммитами,
+                GitHub Actions на lint/types/тесты, Docker или GitHub Pages, README с
+                архитектурой, ограничениями и честным списком того, что ещё не сделано.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section class="projects" id="projects" aria-labelledby="projects-title">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <p class="eyebrow">Проекты</p>
+            <h2 id="projects-title">Три разных задачи — один уровень требований</h2>
+          </div>
+
+          <!-- FinTrack -->
+          <article class="project project--fin reveal" aria-labelledby="fin-title">
+            <div class="project__info">
+              <div class="project__topline">
+                <span class="tag tag--fin">PWA · Offline-first</span>
+                <span class="project__index">01 / 03</span>
+              </div>
+              <h3 id="fin-title">FinTrack</h3>
+              <p class="project__tagline">Личные финансы, которые считают выводы, а не просто хранят траты.</p>
+              <p class="project__desc">
+                Веб-приложение для учёта доходов и расходов: дашборд месяца, график
+                динамики за полгода, кольцевая диаграмма категорий, бюджет по правилу
+                50/30/20 и автоматические инсайты по цифрам. После первого визита
+                открывается без сети: service worker кэширует оболочку, данные остаются
+                только в браузере пользователя.
+              </p>
+              <ul class="project__points">
+                <li>37 unit/компонентных тестов и 4 E2E-сценария, включая офлайн-перезагрузку</li>
+                <li>Демо-набор за 6 месяцев, поиск и фильтр операций, доступная модалка</li>
+                <li>Ноль серверной стоимости: нет бэкенда, аккаунтов и базы данных</li>
+              </ul>
+              <ul class="chips" aria-label="Стек FinTrack">
+                <li>React 19</li>
+                <li>TypeScript 6</li>
+                <li>Vite 8</li>
+                <li>Vitest</li>
+                <li>Playwright</li>
+                <li>Service Worker</li>
+                <li>Docker · nginx</li>
+              </ul>
+              <div class="project__links">
+                <a class="btn btn--fin" href="https://fpvboy6757465.github.io/fintrack/" target="_blank" rel="noopener noreferrer">Открыть демо ↗</a>
+                <a class="btn btn--ghost-dark" href="https://github.com/fpvboy6757465/fintrack" target="_blank" rel="noopener noreferrer">Код на GitHub</a>
+              </div>
+            </div>
+            <div class="gallery project__media project__media--fin reveal" data-gallery>
+              <figure class="gallery__stage">
+                <img
+                  src="./assets/shots/fintrack-dashboard.png"
+                  alt="Дашборд FinTrack: итоги месяца, график доходов и расходов и диаграмма категорий"
+                  width="1440"
+                  height="1690"
+                  loading="lazy"
+                  decoding="async"
+                  data-gallery-main
+                />
+              </figure>
+              <div class="gallery__thumbs" role="group" aria-label="Скриншоты FinTrack">
+                <button type="button" class="gallery__thumb is-active" aria-pressed="true" data-src="./assets/shots/fintrack-dashboard.png" data-alt="Дашборд FinTrack: итоги месяца, график доходов и расходов и диаграмма категорий">
+                  <img src="./assets/shots/fintrack-dashboard.png" alt="Обзор" width="1440" height="1690" loading="lazy" />
+                  <span>Обзор</span>
+                </button>
+                <button type="button" class="gallery__thumb" aria-pressed="false" data-src="./assets/shots/fintrack-analytics.png" data-alt="Аналитика FinTrack: правило 50/30/20, сводка по категориям и месяцам">
+                  <img src="./assets/shots/fintrack-analytics.png" alt="Аналитика" width="1440" height="1500" loading="lazy" />
+                  <span>Аналитика</span>
+                </button>
+                <button type="button" class="gallery__thumb" aria-pressed="false" data-src="./assets/shots/fintrack-form.png" data-alt="Модальная форма добавления операции в FinTrack с выбором категории">
+                  <img src="./assets/shots/fintrack-form.png" alt="Форма операции" width="1440" height="1690" loading="lazy" />
+                  <span>Форма</span>
+                </button>
+                <button type="button" class="gallery__thumb gallery__thumb--tall" aria-pressed="false" data-src="./assets/shots/fintrack-mobile.png" data-alt="Мобильная версия FinTrack с дашбордом и лентой операций">
+                  <img src="./assets/shots/fintrack-mobile.png" alt="Мобильная версия" width="780" height="6818" loading="lazy" />
+                  <span>Мобильная</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Pulse -->
+          <article class="project project--pulse reveal" aria-labelledby="pulse-title">
+            <div class="project__info">
+              <div class="project__topline">
+                <span class="tag tag--pulse">Клиент публичного API</span>
+                <span class="project__index">02 / 03</span>
+              </div>
+              <h3 id="pulse-title">Pulse</h3>
+              <p class="project__tagline">Hacker News, который не дёргает API лишний раз.</p>
+              <p class="project__desc">
+                Тёмный ридер официального Hacker News API: ленты top / new / best,
+                пагинация по 8 историй, TTL-кэш и закладки. Свежий кэш открывается без
+                единого запроса, устаревший используется как запасной вариант при
+                обрыве сети, а удалённые и «мёртвые» посты отфильтровываются до отрисовки.
+              </p>
+              <ul class="project__points">
+                <li>71 unit/компонентный тест и 4 E2E-сценария с детерминированным моком API</li>
+                <li>Кэш: id лент 5 минут, истории 30 минут; догрузка страницы — до 4 параллельных запросов</li>
+                <li>Закладки и оболочка PWA доступны офлайн, ноль бэкенда и API-ключей</li>
+              </ul>
+              <ul class="chips chips--dark" aria-label="Стек Pulse">
+                <li>React 19</li>
+                <li>TypeScript 6</li>
+                <li>Vite 8</li>
+                <li>Vitest</li>
+                <li>Playwright</li>
+                <li>Cache API</li>
+                <li>Docker · nginx</li>
+              </ul>
+              <div class="project__links">
+                <a class="btn btn--pulse" href="https://fpvboy6757465.github.io/pulse-hn/" target="_blank" rel="noopener noreferrer">Открыть демо ↗</a>
+                <a class="btn btn--ghost-light" href="https://github.com/fpvboy6757465/pulse-hn" target="_blank" rel="noopener noreferrer">Код на GitHub</a>
+              </div>
+            </div>
+            <div class="gallery gallery--dark project__media project__media--pulse reveal" data-gallery>
+              <figure class="gallery__stage">
+                <img
+                  src="./assets/shots/pulse-feed.png"
+                  alt="Лента Pulse: карточки историй Hacker News с рейтингом, доменом и кнопкой закладки"
+                  width="1440"
+                  height="1720"
+                  loading="lazy"
+                  decoding="async"
+                  data-gallery-main
+                />
+              </figure>
+              <div class="gallery__thumbs" role="group" aria-label="Скриншоты Pulse">
+                <button type="button" class="gallery__thumb is-active" aria-pressed="true" data-src="./assets/shots/pulse-feed.png" data-alt="Лента Pulse: карточки историй Hacker News с рейтингом, доменом и кнопкой закладки">
+                  <img src="./assets/shots/pulse-feed.png" alt="Лента" width="1440" height="1720" loading="lazy" />
+                  <span>Лента</span>
+                </button>
+                <button type="button" class="gallery__thumb" aria-pressed="false" data-src="./assets/shots/pulse-bookmarks.png" data-alt="Вкладка закладок Pulse с сохранёнными историями">
+                  <img src="./assets/shots/pulse-bookmarks.png" alt="Закладки" width="1440" height="1720" loading="lazy" />
+                  <span>Закладки</span>
+                </button>
+                <button type="button" class="gallery__thumb gallery__thumb--tall" aria-pressed="false" data-src="./assets/shots/pulse-mobile.png" data-alt="Мобильная версия ленты Pulse">
+                  <img src="./assets/shots/pulse-mobile.png" alt="Мобильная версия" width="780" height="2800" loading="lazy" />
+                  <span>Мобильная</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- tgmod -->
+          <article class="project project--tgmod reveal" aria-labelledby="tg-title">
+            <div class="project__info">
+              <div class="project__topline">
+                <span class="tag tag--tgmod">Kotlin/JVM · TDLib</span>
+                <span class="project__index">03 / 03</span>
+              </div>
+              <h3 id="tg-title">tgmod</h3>
+              <p class="project__tagline">Telegram-клиент, который расширяется jar-модами без пересборки.</p>
+              <p class="project__desc">
+                Консольный клиент Telegram на Kotlin/JVM поверх нативного JSON API TDLib
+                через JNA: авторизация по номеру и коду, прослушивание событий и
+                подключаемые моды. Мод — отдельный jar с манифестом и точкой входа;
+                ядро загружает его через <code>URLClassLoader</code> и передаёт события
+                чатов, поэтому <code>example-mod</code> отвечает <code>pong</code> на
+                <code>/ping</code> без изменений в основном приложении.
+              </p>
+              <ul class="project__points">
+                <li>TDLib 1.8.72, Gradle 8.14, JDK 21; 6 JUnit 5 + MockK тестов</li>
+                <li>ktlint и GitHub Actions на каждый push, запуск через installDist</li>
+                <li>Демо-сессия и инструкция по написанию своего мода — в README</li>
+              </ul>
+              <ul class="chips chips--night" aria-label="Стек tgmod">
+                <li>Kotlin</li>
+                <li>JVM 21</li>
+                <li>JNA</li>
+                <li>TDLib</li>
+                <li>Gradle</li>
+                <li>JUnit 5</li>
+                <li>MockK</li>
+                <li>ktlint</li>
+              </ul>
+              <div class="project__links">
+                <a class="btn btn--tgmod" href="https://github.com/fpvboy6757465/tgmod" target="_blank" rel="noopener noreferrer">Код и README на GitHub ↗</a>
+              </div>
+            </div>
+            <div class="project__media project__media--tgmod reveal">
+              <figure class="terminal-frame">
+                <img
+                  src="./assets/shots/tgmod-demo.png"
+                  alt="Демо-сессия tgmod: ввод телефона, загрузка мода hello-world, /ping и ответ pong"
+                  width="1280"
+                  height="620"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </figure>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- QUALITY -->
+      <section class="quality" id="quality" aria-labelledby="quality-title">
+        <div class="wrap">
+          <div class="section-head section-head--light reveal">
+            <p class="eyebrow eyebrow--light">Качество и поставка</p>
+            <h2 id="quality-title">Одинаковый конвейер для каждого репозитория</h2>
+          </div>
+          <ol class="pipeline">
+            <li class="pipeline__step reveal">
+              <span class="pipeline__num">01</span>
+              <h3>Домен</h3>
+              <p>Чистые функции без фреймворка: аналитика, нормализация API, форматирование.</p>
+            </li>
+            <li class="pipeline__step reveal">
+              <span class="pipeline__num">02</span>
+              <h3>Данные</h3>
+              <p>Валидация внешних ответов, безопасная деградация хранилища, кэш и отмена.</p>
+            </li>
+            <li class="pipeline__step reveal">
+              <span class="pipeline__num">03</span>
+              <h3>Интерфейс</h3>
+              <p>Адаптив, клавиатура, ARIA-состояния, понятные пустые и ошибочные экраны.</p>
+            </li>
+            <li class="pipeline__step reveal">
+              <span class="pipeline__num">04</span>
+              <h3>Тесты</h3>
+              <p>Vitest/JUnit для логики и компонентов, Playwright и демо-сессия для сценариев.</p>
+            </li>
+            <li class="pipeline__step reveal">
+              <span class="pipeline__num">05</span>
+              <h3>CI</h3>
+              <p>GitHub Actions: линтер, типы, тесты, E2E-отчёт и публикация на Pages.</p>
+            </li>
+            <li class="pipeline__step reveal">
+              <span class="pipeline__num">06</span>
+              <h3>Поставка</h3>
+              <p>Docker + nginx для веба, installDist для JVM, README с одной командой запуска.</p>
+            </li>
+          </ol>
+
+          <div class="quality__grid">
+            <div class="quality__card reveal">
+              <h3>Что проверяется автоматически</h3>
+              <ul class="checklist">
+                <li>ESLint и <code>tsc --noEmit</code> / ktlint на каждом push</li>
+                <li>114 unit- и компонентных тестов, 8 E2E-сценариев</li>
+                <li>Офлайн-перезагрузка PWA в реальном Chromium</li>
+                <li>Сборка production-бандла и Docker-образа</li>
+              </ul>
+            </div>
+            <div class="quality__card reveal">
+              <h3>Что честно не сделано</h3>
+              <ul class="checklist checklist--muted">
+                <li>Нет синхронизации между устройствами и аккаунтов</li>
+                <li>Docker-образы не запускались локально: Docker не установлен, проверены конфиги</li>
+                <li>PWA-иконки 192/512 px и публикация в стор — в roadmap</li>
+                <li>У tgmod нет GUI: только консольный сценарий</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="contact" aria-labelledby="contact-title">
+        <div class="wrap contact__inner reveal">
+          <div>
+            <p class="eyebrow">Контакты</p>
+            <h2 id="contact-title">Открыт к обсуждению задач и ролей</h2>
+            <p class="contact__lead">
+              Исходники, история коммитов, тесты и README всех трёх проектов — в профиле.
+              Лучший способ связаться — GitHub.
+            </p>
+          </div>
+          <div class="contact__actions">
+            <a class="btn btn--dark" href="https://github.com/fpvboy6757465" target="_blank" rel="noopener noreferrer">github.com/fpvboy6757465 ↗</a>
+            <a class="btn btn--ghost" href="#projects">Вернуться к проектам ↑</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap site-footer__inner">
+        <span>© 2026 fpvboy6757465</span>
+        <span>Свёрстано вручную: один HTML, один CSS, один JS. Без фреймворков и внешних CDN.</span>
+      </div>
+    </footer>
+
+    <script src="./app.js" type="module"></script>
+  </body>
+</html>
