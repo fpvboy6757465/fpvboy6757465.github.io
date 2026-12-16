@@ -6,14 +6,15 @@
     <meta name="theme-color" content="#f4efe4" />
     <meta
       name="description"
-      content="Портфолио fpvboy6757465: FinTrack — офлайн-трекер финансов, Pulse — клиент Hacker News с кэшем и пагинацией, tgmod — Telegram-клиент на Kotlin/TDLib с модами."
+      content="Пет-проекты, которые я довёл до рабочего состояния: FinTrack — трекер денег, Pulse — читалка Hacker News, tgmod — консольный клиент Telegram на Kotlin/TDLib."
     />
-    <title>source. — портфолио · FinTrack, Pulse, tgmod</title>
+    <title>source. — пет-проекты: FinTrack, Pulse, tgmod</title>
     <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
     <a class="skip-link" href="#main">Перейти к содержанию</a>
+    <div class="scroll-progress" aria-hidden="true"><span></span></div>
 
     <header class="site-header" id="top">
       <div class="wrap site-header__inner">
@@ -23,7 +24,7 @@
         <nav class="site-nav" aria-label="Основная навигация">
           <a href="#projects">Проекты</a>
           <a href="#approach">Подход</a>
-          <a href="#quality">Качество</a>
+          <a href="#quality">Проверки</a>
           <a class="site-nav__ext" href="https://github.com/fpvboy6757465" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
         </nav>
       </div>
@@ -35,42 +36,43 @@
         <div class="hero__glow" aria-hidden="true"></div>
         <div class="wrap hero__grid">
           <div class="hero__copy">
-            <p class="eyebrow reveal">Портфолио · 3 проекта · 2026</p>
+            <p class="eyebrow reveal">Портфолио · 2026 · три проекта</p>
             <h1 id="hero-title" class="hero__title reveal">
-              Продукты, которые решают задачу,<br />
-              а не <span class="hl hl--lime">демонстрируют стек</span>.
+              Пишу вещи, которыми<br />
+              <span class="hl hl--lime">пользуюсь сам</span>.
             </h1>
             <p class="hero__lead reveal">
-              Проектирую и довожу до поставки: от чистого домена и тестируемых данных
-              до Docker, CI и README, по которому проект запускается одной командой.
-              Ниже — три самостоятельных продукта: финтех-PWA, клиент публичного API
-              и нативный Telegram-клиент с модами.
+              Здесь три пет-проекта: трекер денег FinTrack, читалка Hacker News Pulse
+              и консольный клиент Telegram tgmod на Kotlin. У каждого — тесты, CI и
+              README с запуском одной командой. Два приложения открываются прямо в
+              браузере, третий собирается из исходников.
             </p>
+            <p class="hero__scrawl reveal" aria-hidden="true">сделано руками, без конструкторов</p>
             <div class="hero__actions reveal">
               <a class="btn btn--dark" href="#projects">Смотреть проекты <span aria-hidden="true">↓</span></a>
-              <a class="btn btn--ghost" href="https://github.com/fpvboy6757465" target="_blank" rel="noopener noreferrer">Профиль на GitHub ↗</a>
+              <a class="btn btn--ghost" href="https://github.com/fpvboy6757465" target="_blank" rel="noopener noreferrer">Мой GitHub ↗</a>
             </div>
             <dl class="hero__stats reveal" aria-label="Ключевые цифры">
               <div>
                 <dt>Проекта</dt>
-                <dd>03</dd>
+                <dd data-count="3">3</dd>
               </div>
               <div>
                 <dt>Unit-тестов</dt>
-                <dd>114</dd>
+                <dd data-count="114">114</dd>
               </div>
               <div>
                 <dt>E2E-сценариев</dt>
-                <dd>08</dd>
+                <dd data-count="8">8</dd>
               </div>
               <div>
-                <dt>Стоимость хостинга</dt>
+                <dt>Хостинг</dt>
                 <dd>0 ₽</dd>
               </div>
             </dl>
           </div>
 
-          <div class="hero__visual reveal" aria-label="Превью проектов" role="img">
+          <div class="hero__visual reveal" aria-label="Превью проектов" role="img" data-tilt>
             <figure class="float-card float-card--back">
               <img src="./assets/shots/pulse-feed.png" alt="" width="1440" height="1720" />
             </figure>
@@ -86,39 +88,55 @@
         </div>
       </section>
 
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker__track">
+          <span class="ticker__group">
+            <b>FinTrack</b> 50/30/20 <i>✦</i> offline-first <i>✦</i> <b>Pulse</b> TTL 5 мин / 30 мин
+            <i>✦</i> <b>tgmod</b> Kotlin + TDLib <i>✦</i> 114 unit-тестов <i>✦</i> 8 E2E-сценариев
+            <i>✦</i> 0 ₽ за хостинг <i>✦</i>
+          </span>
+          <span class="ticker__group">
+            <b>FinTrack</b> 50/30/20 <i>✦</i> offline-first <i>✦</i> <b>Pulse</b> TTL 5 мин / 30 мин
+            <i>✦</i> <b>tgmod</b> Kotlin + TDLib <i>✦</i> 114 unit-тестов <i>✦</i> 8 E2E-сценариев
+            <i>✦</i> 0 ₽ за хостинг <i>✦</i>
+          </span>
+        </div>
+      </div>
+
       <!-- APPROACH -->
       <section class="approach" id="approach" aria-labelledby="approach-title">
         <div class="wrap">
           <div class="section-head reveal">
             <p class="eyebrow">Подход</p>
-            <h2 id="approach-title">Три правила, по которым собран каждый проект</h2>
+            <h2 id="approach-title">Как я подхожу к пет-проектам</h2>
           </div>
           <div class="cards-3">
             <article class="principle reveal">
               <span class="principle__num">01</span>
-              <h3>Польза важнее витрины</h3>
+              <h3>Делаю то, чем буду пользоваться</h3>
               <p>
-                FinTrack отвечает на вопрос «сколько я сохранил и куда ушли деньги»,
-                Pulse экономит запросы к API и работает в метро, tgmod расширяется
-                модами без пересборки ядра. Фичи выбраны под сценарий, а не под резюме.
+                FinTrack отвечает, сколько осталось до зарплаты и куда ушли деньги.
+                Pulse не дёргает Hacker News лишний раз в метро. tgmod отвечает
+                <code>pong</code> на <code>/ping</code> и заодно учит меня TDLib.
+                Фичи выбирал под конкретный сценарий.
               </p>
             </article>
             <article class="principle reveal">
               <span class="principle__num">02</span>
-              <h3>Домен отделён от инфраструктуры</h3>
+              <h3>Логику можно проверить без браузера</h3>
               <p>
-                Аналитика 50/30/20, нормализация ответов HN и TTL-кэш — чистые функции
-                без React, сети и браузера. Их можно перенести в другое приложение и
-                проверить unit-тестами за миллисекунды.
+                Аналитика 50/30/20, разбор ответов HN и TTL-кэш — обычные функции без
+                React, сети и <code>localStorage</code>. Их гоняю unit-тестами за
+                миллисекунды и при желании могу перенести в другой проект.
               </p>
             </article>
             <article class="principle reveal">
               <span class="principle__num">03</span>
-              <h3>Готовность к поставке — часть задачи</h3>
+              <h3>Довожу до состояния «можно запустить»</h3>
               <p>
-                У каждого проекта есть осмысленная git-история с ветками и merge-коммитами,
-                GitHub Actions на lint/types/тесты, Docker или GitHub Pages, README с
-                архитектурой, ограничениями и честным списком того, что ещё не сделано.
+                В каждом репозитории есть ветки и осмысленные коммиты, GitHub Actions
+                с линтером и тестами, Docker или GitHub Pages. В README — архитектура,
+                ограничения и честный список того, что я ещё не сделал.
               </p>
             </article>
           </div>
@@ -130,7 +148,7 @@
         <div class="wrap">
           <div class="section-head reveal">
             <p class="eyebrow">Проекты</p>
-            <h2 id="projects-title">Три разных задачи — один уровень требований</h2>
+            <h2 id="projects-title">Что уже работает и где на это посмотреть</h2>
           </div>
 
           <!-- FinTrack -->
@@ -141,18 +159,17 @@
                 <span class="project__index">01 / 03</span>
               </div>
               <h3 id="fin-title">FinTrack</h3>
-              <p class="project__tagline">Личные финансы, которые считают выводы, а не просто хранят траты.</p>
+              <p class="project__tagline">Трекер денег, который сам считает, сколько у меня осталось.</p>
               <p class="project__desc">
-                Веб-приложение для учёта доходов и расходов: дашборд месяца, график
-                динамики за полгода, кольцевая диаграмма категорий, бюджет по правилу
-                50/30/20 и автоматические инсайты по цифрам. После первого визита
-                открывается без сети: service worker кэширует оболочку, данные остаются
-                только в браузере пользователя.
+                PWA для учёта доходов и расходов: итоги месяца, график за полгода,
+                диаграмма категорий, бюджет 50/30/20 и короткие выводы по цифрам. Всё
+                хранится в браузере. После первого визита открывается без сети — можно
+                записать трату в метро или в самолёте.
               </p>
               <ul class="project__points">
                 <li>37 unit/компонентных тестов и 4 E2E-сценария, включая офлайн-перезагрузку</li>
-                <li>Демо-набор за 6 месяцев, поиск и фильтр операций, доступная модалка</li>
-                <li>Ноль серверной стоимости: нет бэкенда, аккаунтов и базы данных</li>
+                <li>Демо-данные за 6 месяцев; поиск, фильтр и удаление операций</li>
+                <li>Нет бэкенда, аккаунтов и хостинга — данные не уходят с устройства</li>
               </ul>
               <ul class="chips" aria-label="Стек FinTrack">
                 <li>React 19</li>
@@ -164,7 +181,7 @@
                 <li>Docker · nginx</li>
               </ul>
               <div class="project__links">
-                <a class="btn btn--fin" href="https://fpvboy6757465.github.io/fintrack/" target="_blank" rel="noopener noreferrer">Открыть демо ↗</a>
+                <a class="btn btn--fin" href="https://fpvboy6757465.github.io/fintrack/" target="_blank" rel="noopener noreferrer">Открыть FinTrack ↗</a>
                 <a class="btn btn--ghost-dark" href="https://github.com/fpvboy6757465/fintrack" target="_blank" rel="noopener noreferrer">Код на GitHub</a>
               </div>
             </div>
@@ -209,17 +226,17 @@
                 <span class="project__index">02 / 03</span>
               </div>
               <h3 id="pulse-title">Pulse</h3>
-              <p class="project__tagline">Hacker News, который не дёргает API лишний раз.</p>
+              <p class="project__tagline">Читалка Hacker News, которая переживает пропавший интернет.</p>
               <p class="project__desc">
-                Тёмный ридер официального Hacker News API: ленты top / new / best,
-                пагинация по 8 историй, TTL-кэш и закладки. Свежий кэш открывается без
-                единого запроса, устаревший используется как запасной вариант при
-                обрыве сети, а удалённые и «мёртвые» посты отфильтровываются до отрисовки.
+                Тёмный клиент официального HN API: ленты top / new / best, по 8 историй
+                на страницу, закладки и TTL-кэш. Свежий кэш открывается без единого
+                запроса, устаревший остаётся запасным вариантом, если сеть отвалилась.
+                Удалённые и «мёртвые» посты отсеиваются до отрисовки.
               </p>
               <ul class="project__points">
                 <li>71 unit/компонентный тест и 4 E2E-сценария с детерминированным моком API</li>
-                <li>Кэш: id лент 5 минут, истории 30 минут; догрузка страницы — до 4 параллельных запросов</li>
-                <li>Закладки и оболочка PWA доступны офлайн, ноль бэкенда и API-ключей</li>
+                <li>ID лент кэшируются на 5 минут, истории — на 30; догрузка до 4 запросов параллельно</li>
+                <li>Закладки и оболочка PWA работают офлайн, API-ключи не нужны</li>
               </ul>
               <ul class="chips chips--dark" aria-label="Стек Pulse">
                 <li>React 19</li>
@@ -231,7 +248,7 @@
                 <li>Docker · nginx</li>
               </ul>
               <div class="project__links">
-                <a class="btn btn--pulse" href="https://fpvboy6757465.github.io/pulse-hn/" target="_blank" rel="noopener noreferrer">Открыть демо ↗</a>
+                <a class="btn btn--pulse" href="https://fpvboy6757465.github.io/pulse-hn/" target="_blank" rel="noopener noreferrer">Открыть Pulse ↗</a>
                 <a class="btn btn--ghost-light" href="https://github.com/fpvboy6757465/pulse-hn" target="_blank" rel="noopener noreferrer">Код на GitHub</a>
               </div>
             </div>
@@ -272,19 +289,18 @@
                 <span class="project__index">03 / 03</span>
               </div>
               <h3 id="tg-title">tgmod</h3>
-              <p class="project__tagline">Telegram-клиент, который расширяется jar-модами без пересборки.</p>
+              <p class="project__tagline">Консольный Telegram-клиент, который расширяется jar-модами без пересборки.</p>
               <p class="project__desc">
-                Консольный клиент Telegram на Kotlin/JVM поверх нативного JSON API TDLib
-                через JNA: авторизация по номеру и коду, прослушивание событий и
-                подключаемые моды. Мод — отдельный jar с манифестом и точкой входа;
-                ядро загружает его через <code>URLClassLoader</code> и передаёт события
-                чатов, поэтому <code>example-mod</code> отвечает <code>pong</code> на
-                <code>/ping</code> без изменений в основном приложении.
+                Клиент на Kotlin/JVM поверх нативного JSON API TDLib через JNA: вход по
+                номеру и коду, события чатов и подключаемые моды. Мод — отдельный jar;
+                ядро грузит его через <code>URLClassLoader</code> и передаёт события.
+                <code>example-mod</code> отвечает <code>pong</code> на <code>/ping</code>,
+                и ради этого не пришлось трогать основной код.
               </p>
               <ul class="project__points">
-                <li>TDLib 1.8.72, Gradle 8.14, JDK 21; 6 JUnit 5 + MockK тестов</li>
-                <li>ktlint и GitHub Actions на каждый push, запуск через installDist</li>
-                <li>Демо-сессия и инструкция по написанию своего мода — в README</li>
+                <li>TDLib 1.8.72, Gradle 8.14, JDK 21; 6 тестов на JUnit 5 и MockK</li>
+                <li>ktlint и GitHub Actions на каждый push; запуск через <code>./gradlew :app:run</code></li>
+                <li>Пример мода и разбор, как написать свой, — в README</li>
               </ul>
               <ul class="chips chips--night" aria-label="Стек tgmod">
                 <li>Kotlin</li>
@@ -320,39 +336,39 @@
       <section class="quality" id="quality" aria-labelledby="quality-title">
         <div class="wrap">
           <div class="section-head section-head--light reveal">
-            <p class="eyebrow eyebrow--light">Качество и поставка</p>
-            <h2 id="quality-title">Одинаковый конвейер для каждого репозитория</h2>
+            <p class="eyebrow eyebrow--light">Проверки и поставка</p>
+            <h2 id="quality-title">Что я проверяю в каждом проекте</h2>
           </div>
           <ol class="pipeline">
             <li class="pipeline__step reveal">
               <span class="pipeline__num">01</span>
               <h3>Домен</h3>
-              <p>Чистые функции без фреймворка: аналитика, нормализация API, форматирование.</p>
+              <p>Чистые функции без фреймворка: аналитика, разбор ответов API, форматирование.</p>
             </li>
             <li class="pipeline__step reveal">
               <span class="pipeline__num">02</span>
               <h3>Данные</h3>
-              <p>Валидация внешних ответов, безопасная деградация хранилища, кэш и отмена.</p>
+              <p>Проверка внешних ответов, терпимость к битому хранилищу, кэш и отмена запросов.</p>
             </li>
             <li class="pipeline__step reveal">
               <span class="pipeline__num">03</span>
               <h3>Интерфейс</h3>
-              <p>Адаптив, клавиатура, ARIA-состояния, понятные пустые и ошибочные экраны.</p>
+              <p>Адаптив под телефон, работа с клавиатуры, ARIA-состояния, понятные пустые и ошибочные экраны.</p>
             </li>
             <li class="pipeline__step reveal">
               <span class="pipeline__num">04</span>
               <h3>Тесты</h3>
-              <p>Vitest/JUnit для логики и компонентов, Playwright и демо-сессия для сценариев.</p>
+              <p>Vitest и JUnit для логики и компонентов, Playwright для сценариев, демо-сессия для tgmod.</p>
             </li>
             <li class="pipeline__step reveal">
               <span class="pipeline__num">05</span>
               <h3>CI</h3>
-              <p>GitHub Actions: линтер, типы, тесты, E2E-отчёт и публикация на Pages.</p>
+              <p>GitHub Actions на каждый push: линтер, типы, тесты, отчёт E2E и деплой на Pages.</p>
             </li>
             <li class="pipeline__step reveal">
               <span class="pipeline__num">06</span>
               <h3>Поставка</h3>
-              <p>Docker + nginx для веба, installDist для JVM, README с одной командой запуска.</p>
+              <p>Docker + nginx для веба, installDist для JVM, README с командой запуска.</p>
             </li>
           </ol>
 
@@ -362,20 +378,25 @@
               <ul class="checklist">
                 <li>ESLint и <code>tsc --noEmit</code> / ktlint на каждом push</li>
                 <li>114 unit- и компонентных тестов, 8 E2E-сценариев</li>
-                <li>Офлайн-перезагрузка PWA в реальном Chromium</li>
-                <li>Сборка production-бандла и Docker-образа</li>
+                <li>Офлайн-перезагрузка PWA в настоящем Chromium</li>
+                <li>Production-сборка Vite; Docker-образы в CI не собираются</li>
               </ul>
             </div>
             <div class="quality__card reveal">
               <h3>Что честно не сделано</h3>
               <ul class="checklist checklist--muted">
-                <li>Нет синхронизации между устройствами и аккаунтов</li>
-                <li>Docker-образы не запускались локально: Docker не установлен, проверены конфиги</li>
-                <li>PWA-иконки 192/512 px и публикация в стор — в roadmap</li>
-                <li>У tgmod нет GUI: только консольный сценарий</li>
+                <li>Нет синхронизации между устройствами и аккаунтов — данные живут в одном браузере</li>
+                <li>Docker локально не проверял: на моей машине его нет, конфиги вычитаны глазами</li>
+                <li>Иконки PWA 192/512 px и публикация в стор — в планах</li>
+                <li>У tgmod только консоль, GUI ещё не делал</li>
               </ul>
             </div>
           </div>
+          <p class="quality__note reveal">
+            Если бы начинал заново: в FinTrack сначала сделал бы экспорт JSON, а потом
+            графики; в Pulse — ветку комментариев, а потом пагинацию; в tgmod —
+            версионирование API модов, чтобы старые jar не отваливались молча.
+          </p>
         </div>
       </section>
 
@@ -383,15 +404,16 @@
       <section class="contact" aria-labelledby="contact-title">
         <div class="wrap contact__inner reveal">
           <div>
-            <p class="eyebrow">Контакты</p>
-            <h2 id="contact-title">Открыт к обсуждению задач и ролей</h2>
+            <p class="eyebrow">Связаться</p>
+            <h2 id="contact-title">Написать мне можно на GitHub</h2>
             <p class="contact__lead">
-              Исходники, история коммитов, тесты и README всех трёх проектов — в профиле.
-              Лучший способ связаться — GitHub.
+              Исходники всех трёх проектов, коммиты, ветки и CI лежат в открытых
+              репозиториях. Вопросы и замечания удобнее всего оставить в Issues —
+              я стараюсь отвечать.
             </p>
           </div>
           <div class="contact__actions">
-            <a class="btn btn--dark" href="https://github.com/fpvboy6757465" target="_blank" rel="noopener noreferrer">github.com/fpvboy6757465 ↗</a>
+            <a class="btn btn--dark" href="https://github.com/fpvboy6757465" target="_blank" rel="noopener noreferrer">Профиль на GitHub ↗</a>
             <a class="btn btn--ghost" href="#projects">Вернуться к проектам ↑</a>
           </div>
         </div>
@@ -400,8 +422,8 @@
 
     <footer class="site-footer">
       <div class="wrap site-footer__inner">
-        <span>© 2026 fpvboy6757465</span>
-        <span>Свёрстано вручную: один HTML, один CSS, один JS. Без фреймворков и внешних CDN.</span>
+        <span>© 2026 source.</span>
+        <span>Один HTML, один CSS, один JS. Без фреймворков, сборки и внешних CDN.</span>
       </div>
     </footer>
 
