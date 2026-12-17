@@ -388,17 +388,15 @@ code {
 }
 
 .btn--primary {
-  color: #060816;
-  background: linear-gradient(120deg, #8ceeff, #b3a5ff 58%, #ffa8da);
-  box-shadow:
-    0 8px 30px rgba(125, 233, 255, 0.22),
-    inset 0 1px 0 rgba(255, 255, 255, 0.55);
+  color: #05060f;
+  background: #ffffff;
+  border-color: #ffffff;
+  box-shadow: 0 8px 26px rgba(255, 255, 255, 0.16);
 }
 
 .btn--primary:hover {
-  box-shadow:
-    0 12px 38px rgba(139, 143, 255, 0.36),
-    inset 0 1px 0 rgba(255, 255, 255, 0.55);
+  background: #ffffff;
+  box-shadow: 0 12px 34px rgba(255, 255, 255, 0.24);
 }
 
 .btn--ghost {
