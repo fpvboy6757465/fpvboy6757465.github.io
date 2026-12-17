@@ -6,9 +6,9 @@
     <meta name="theme-color" content="#05060f" />
     <meta
       name="description"
-      content="Пет-проекты, которые я довёл до рабочего состояния: FinTrack — трекер денег, Pulse — читалка Hacker News, tgmod — консольный клиент Telegram на Kotlin/TDLib."
+      content="Пет-проекты, которые я довёл до рабочего состояния: FinTrack — трекер денег, Pulse — читалка Hacker News, CRM для отдела продаж и tgmod — консольный клиент Telegram на Kotlin/TDLib."
     />
-    <title>fpv boy — пет-проекты: FinTrack, Pulse, tgmod</title>
+    <title>fpv boy — пет-проекты: FinTrack, Pulse, CRM, tgmod</title>
     <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
     <link rel="stylesheet" href="./styles.css" />
   </head>
@@ -41,16 +41,17 @@
       <section class="hero" aria-labelledby="hero-title">
         <div class="wrap hero__grid">
           <div class="hero__copy">
-            <p class="eyebrow reveal">Портфолио · 2026 · три проекта</p>
+            <p class="eyebrow reveal">Портфолио · 2026 · четыре проекта</p>
             <h1 id="hero-title" class="hero__title reveal">
               Пишу вещи, которыми<br />
               <span class="hl">пользуюсь сам</span>.
             </h1>
             <p class="hero__lead reveal">
-              Здесь три пет-проекта: трекер денег FinTrack, читалка Hacker News Pulse
-              и консольный клиент Telegram tgmod на Kotlin. У каждого — тесты, CI и
-              README с запуском одной командой. Два приложения открываются прямо в
-              браузере, третий собирается из исходников.
+              Здесь четыре пет-проекта: трекер денег FinTrack, читалка Hacker News
+              Pulse, мини-CRM для отдела продаж и консольный клиент Telegram tgmod
+              на Kotlin. У каждого — тесты, CI и README с запуском одной командой.
+              FinTrack, Pulse и CRM открываются в браузере и собираются как нативные
+              Kotlin Multiplatform приложения, tgmod собирается из исходников.
             </p>
             <div class="hero__actions reveal">
               <a class="btn btn--primary" href="#projects">Смотреть проекты <span aria-hidden="true">↓</span></a>
@@ -59,15 +60,15 @@
             <dl class="hero__stats reveal" aria-label="Ключевые цифры">
               <div>
                 <dt>Проекта</dt>
-                <dd data-count="3">3</dd>
+                <dd data-count="4">4</dd>
               </div>
               <div>
                 <dt>Unit-тестов</dt>
-                <dd data-count="114">114</dd>
+                <dd data-count="133">133</dd>
               </div>
               <div>
                 <dt>E2E-сценариев</dt>
-                <dd data-count="8">8</dd>
+                <dd data-count="13">13</dd>
               </div>
               <div>
                 <dt>Хостинг</dt>
@@ -109,12 +110,14 @@
         <div class="ticker__track">
           <span class="ticker__group">
             <b>FinTrack</b> 50/30/20 <i>✦</i> offline-first <i>✦</i> <b>Pulse</b> TTL 5 мин / 30 мин
-            <i>✦</i> <b>tgmod</b> Kotlin + TDLib <i>✦</i> 114 unit-тестов <i>✦</i> 8 E2E-сценариев
+            <i>✦</i> <b>CRM</b> воронка продаж <i>✦</i> <b>tgmod</b> Kotlin + TDLib <i>✦</i> 133 unit-теста
+            <i>✦</i> 13 E2E-сценариев
             <i>✦</i> 0 ₽ за хостинг <i>✦</i>
           </span>
           <span class="ticker__group">
             <b>FinTrack</b> 50/30/20 <i>✦</i> offline-first <i>✦</i> <b>Pulse</b> TTL 5 мин / 30 мин
-            <i>✦</i> <b>tgmod</b> Kotlin + TDLib <i>✦</i> 114 unit-тестов <i>✦</i> 8 E2E-сценариев
+            <i>✦</i> <b>CRM</b> воронка продаж <i>✦</i> <b>tgmod</b> Kotlin + TDLib <i>✦</i> 133 unit-теста
+            <i>✦</i> 13 E2E-сценариев
             <i>✦</i> 0 ₽ за хостинг <i>✦</i>
           </span>
         </div>
@@ -173,7 +176,7 @@
             <div class="project__info">
               <div class="project__topline">
                 <span class="tag tag--fin">PWA · Offline-first</span>
-                <span class="project__index">01 / 03</span>
+                <span class="project__index">01 / 04</span>
               </div>
               <h3 id="fin-title">FinTrack</h3>
               <p class="project__tagline">Трекер денег, который сам считает, сколько у меня осталось.</p>
@@ -201,6 +204,7 @@
               <div class="project__links">
                 <a class="btn btn--primary" href="https://fpvboy6757465.github.io/fintrack/" target="_blank" rel="noopener noreferrer">Открыть FinTrack ↗</a>
                 <a class="btn btn--ghost" href="https://github.com/fpvboy6757465/fintrack" target="_blank" rel="noopener noreferrer">Код на GitHub</a>
+                <a class="btn btn--ghost" href="https://github.com/fpvboy6757465/fintrack-kmp" target="_blank" rel="noopener noreferrer">Kotlin KMP ↗</a>
               </div>
             </div>
             <div class="gallery project__media reveal" data-gallery>
@@ -241,7 +245,7 @@
             <div class="project__info">
               <div class="project__topline">
                 <span class="tag tag--pulse">Клиент публичного API</span>
-                <span class="project__index">02 / 03</span>
+                <span class="project__index">02 / 04</span>
               </div>
               <h3 id="pulse-title">Pulse</h3>
               <p class="project__tagline">Читалка Hacker News, которая переживает пропавший интернет.</p>
@@ -268,6 +272,7 @@
               <div class="project__links">
                 <a class="btn btn--primary" href="https://fpvboy6757465.github.io/pulse-hn/" target="_blank" rel="noopener noreferrer">Открыть Pulse ↗</a>
                 <a class="btn btn--ghost" href="https://github.com/fpvboy6757465/pulse-hn" target="_blank" rel="noopener noreferrer">Код на GitHub</a>
+                <a class="btn btn--ghost" href="https://github.com/fpvboy6757465/pulse-hn-kmp" target="_blank" rel="noopener noreferrer">Kotlin KMP ↗</a>
               </div>
             </div>
             <div class="gallery project__media reveal" data-gallery>
@@ -299,12 +304,74 @@
             </div>
           </article>
 
+
+          <!-- CRM -->
+          <article class="project spot reveal" aria-labelledby="crm-title">
+            <div class="project__info">
+              <div class="project__topline">
+                <span class="tag">Мини-CRM · офлайн-first</span>
+                <span class="project__index">03 / 04</span>
+              </div>
+              <h3 id="crm-title">CRM</h3>
+              <p class="project__tagline">Контакты, сделки, задачи и воронка — без аккаунтов и бэкенда.</p>
+              <p class="project__desc">
+                Система для отдела продаж: контакты с поиском по всем полям, сделки
+                на стадиях «Новая → Переговоры → Предложение → Успех / Провал»,
+                задачи со сроками и приоритетами и дашборд с суммой в работе,
+                конверсией и ближайшими делами. Данные лежат в браузере, старт — с
+                нуля, демо-набор подгружается одной кнопкой и очищается с подтверждением.
+              </p>
+              <ul class="project__points">
+                <li>19 unit/компонентных тестов и 5 E2E-сценариев, включая битый localStorage и мобильную раскладку</li>
+                <li>Тёмная космическая палитра, белые кнопки, адаптив от 360px, ARIA и prefers-reduced-motion</li>
+                <li>Есть нативная Kotlin Multiplatform версия для Android и Desktop</li>
+              </ul>
+              <ul class="chips" aria-label="Стек CRM">
+                <li>React 19</li>
+                <li>TypeScript 6</li>
+                <li>Vite 8</li>
+                <li>Vitest</li>
+                <li>Playwright</li>
+                <li>localStorage</li>
+                <li>Kotlin KMP</li>
+              </ul>
+              <div class="project__links">
+                <a class="btn btn--primary" href="https://fpvboy6757465.github.io/crm/" target="_blank" rel="noopener noreferrer">Открыть CRM ↗</a>
+                <a class="btn btn--ghost" href="https://github.com/fpvboy6757465/crm" target="_blank" rel="noopener noreferrer">Код на GitHub</a>
+                <a class="btn btn--ghost" href="https://github.com/fpvboy6757465/crm-kmp" target="_blank" rel="noopener noreferrer">Kotlin KMP ↗</a>
+              </div>
+            </div>
+            <div class="gallery project__media reveal" data-gallery>
+              <figure class="gallery__stage">
+                <img
+                  src="./assets/shots/crm-dashboard.png"
+                  alt="Дашборд CRM: метрики воронки, сделки по этапам и ближайшие задачи"
+                  width="1440"
+                  height="1138"
+                  loading="lazy"
+                  decoding="async"
+                  data-gallery-main
+                />
+              </figure>
+              <div class="gallery__thumbs" role="group" aria-label="Скриншоты CRM">
+                <button type="button" class="gallery__thumb is-active" aria-pressed="true" data-src="./assets/shots/crm-dashboard.png" data-alt="Дашборд CRM: метрики воронки, сделки по этапам и ближайшие задачи">
+                  <img src="./assets/shots/crm-dashboard.png" alt="Обзор" width="1440" height="1138" loading="lazy" />
+                  <span>Обзор</span>
+                </button>
+                <button type="button" class="gallery__thumb" aria-pressed="false" data-src="./assets/shots/crm-deals.png" data-alt="Сделки CRM: карточки со стадиями воронки, суммами и переключением этапов">
+                  <img src="./assets/shots/crm-deals.png" alt="Сделки" width="1440" height="1000" loading="lazy" />
+                  <span>Сделки</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
           <!-- tgmod -->
           <article class="project spot reveal" aria-labelledby="tg-title">
             <div class="project__info">
               <div class="project__topline">
                 <span class="tag tag--tgmod">Kotlin/JVM · TDLib</span>
-                <span class="project__index">03 / 03</span>
+                <span class="project__index">04 / 04</span>
               </div>
               <h3 id="tg-title">tgmod</h3>
               <p class="project__tagline">Консольный Telegram-клиент, который расширяется jar-модами без пересборки.</p>
@@ -399,7 +466,7 @@
               <h3>Что проверяется автоматически</h3>
               <ul class="checklist">
                 <li>ESLint и <code>tsc --noEmit</code> / ktlint на каждом push</li>
-                <li>114 unit- и компонентных тестов, 8 E2E-сценариев</li>
+                <li>133 unit- и компонентных теста, 13 E2E-сценариев и 30 тестов KMP-логики</li>
                 <li>Офлайн-перезагрузка PWA в настоящем Chromium</li>
                 <li>Production-сборка Vite; Docker-образы в CI не собираются</li>
               </ul>
@@ -429,8 +496,8 @@
             <p class="eyebrow">Связаться</p>
             <h2 id="contact-title">Написать мне можно на GitHub</h2>
             <p class="contact__lead">
-              Исходники всех трёх проектов, коммиты, ветки и CI лежат в открытых
-              репозиториях. Вопросы и замечания удобнее всего оставить в Issues —
+              Исходники всех четырёх проектов и их Kotlin-версий, коммиты, ветки и CI
+              лежат в открытых репозиториях. Вопросы и замечания удобнее всего оставить в Issues —
               я стараюсь отвечать.
             </p>
           </div>
