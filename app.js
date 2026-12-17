@@ -159,7 +159,7 @@ function setupSpace() {
   const ctx = canvas.getContext('2d')
   if (!ctx) return
 
-  const palette = ['#ffffff', '#bfe9ff', '#cdc6ff', '#ffe3b3']
+  const palette = ['#ffffff', '#ffd3bd', '#ffe4c2', '#ffb27a']
   let width = 0
   let height = 0
   let dpr = 1
@@ -259,7 +259,7 @@ function setupSpace() {
       const ty = s.y - s.vy * 12
       const grad = ctx.createLinearGradient(s.x, s.y, tx, ty)
       grad.addColorStop(0, `rgba(255,255,255,${0.9 * fade})`)
-      grad.addColorStop(1, 'rgba(125,233,255,0)')
+      grad.addColorStop(1, 'rgba(255,122,69,0)')
       ctx.globalAlpha = 1
       ctx.strokeStyle = grad
       ctx.lineWidth = 1.6
