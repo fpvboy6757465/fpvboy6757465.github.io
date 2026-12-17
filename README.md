@@ -1,8 +1,10 @@
 # Портфолио · source.
 
-Одностраничник с тремя моими пет-проектами: **FinTrack** (трекер денег, который
-работает офлайн), **Pulse** (читалка Hacker News с кэшем и закладками) и
-**tgmod** (консольный Telegram-клиент на Kotlin/JVM с jar-модами).
+Одностраничник с моими пет-проектами: **FinTrack** (трекер денег, который
+работает офлайн), **Pulse** (читалка Hacker News с кэшем и закладками), **CRM**
+(контакты, сделки и задачи), **DaFit Mod** (модификация приложения фитнес-браслета)
+и **tgmod** (консольный Telegram-клиент на Kotlin/JVM с jar-модами). У FinTrack,
+Pulse и CRM есть версии на Kotlin Multiplatform.
 
 Живая версия: <https://fpvboy6757465.github.io/>
 
@@ -36,14 +38,17 @@ portfolio/
 └── assets/
     ├── favicon.svg
     ├── fonts/   # Manrope Variable, Unbounded Variable (woff2)
-    └── shots/   # скриншоты FinTrack, Pulse и tgmod
+    └── shots/   # скриншоты FinTrack, Pulse, CRM, DaFit Mod
 ```
 
 ## Ссылки
 
 - [FinTrack — демо](https://fpvboy6757465.github.io/fintrack/) · [код](https://github.com/fpvboy6757465/fintrack)
 - [Pulse — демо](https://fpvboy6757465.github.io/pulse-hn/) · [код](https://github.com/fpvboy6757465/pulse-hn)
+- [CRM — демо](https://fpvboy6757465.github.io/crm/) · [код](https://github.com/fpvboy6757465/crm)
+- [DaFit Mod — APK](https://github.com/fpvboy6757465/dafit-mod/releases/tag/v2.5.0-mod3) · [код](https://github.com/fpvboy6757465/dafit-mod)
 - [tgmod — код](https://github.com/fpvboy6757465/tgmod)
+- [Все репозитории](https://github.com/fpvboy6757465?tab=repositories)
 
 ## Лицензия
 
