@@ -3,23 +3,29 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#f4efe4" />
+    <meta name="theme-color" content="#05060f" />
     <meta
       name="description"
       content="Пет-проекты, которые я довёл до рабочего состояния: FinTrack — трекер денег, Pulse — читалка Hacker News, tgmod — консольный клиент Telegram на Kotlin/TDLib."
     />
-    <title>source. — пет-проекты: FinTrack, Pulse, tgmod</title>
+    <title>fpv boy — пет-проекты: FinTrack, Pulse, tgmod</title>
     <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
     <a class="skip-link" href="#main">Перейти к содержанию</a>
+    <canvas class="space" id="space" aria-hidden="true"></canvas>
+    <div class="nebula" aria-hidden="true">
+      <span class="nebula__blob nebula__blob--one"></span>
+      <span class="nebula__blob nebula__blob--two"></span>
+      <span class="nebula__blob nebula__blob--three"></span>
+    </div>
     <div class="scroll-progress" aria-hidden="true"><span></span></div>
 
     <header class="site-header" id="top">
       <div class="wrap site-header__inner">
-        <a class="wordmark" href="#top" aria-label="source. — наверх">
-          source<span>.</span>
+        <a class="wordmark" href="#top" aria-label="fpv boy — наверх">
+          fpv boy<span>.</span>
         </a>
         <nav class="site-nav" aria-label="Основная навигация">
           <a href="#projects">Проекты</a>
@@ -33,13 +39,12 @@
     <main id="main">
       <!-- HERO -->
       <section class="hero" aria-labelledby="hero-title">
-        <div class="hero__glow" aria-hidden="true"></div>
         <div class="wrap hero__grid">
           <div class="hero__copy">
             <p class="eyebrow reveal">Портфолио · 2026 · три проекта</p>
             <h1 id="hero-title" class="hero__title reveal">
               Пишу вещи, которыми<br />
-              <span class="hl hl--lime">пользуюсь сам</span>.
+              <span class="hl">пользуюсь сам</span>.
             </h1>
             <p class="hero__lead reveal">
               Здесь три пет-проекта: трекер денег FinTrack, читалка Hacker News Pulse
@@ -47,9 +52,8 @@
               README с запуском одной командой. Два приложения открываются прямо в
               браузере, третий собирается из исходников.
             </p>
-            <p class="hero__scrawl reveal" aria-hidden="true">сделано руками, без конструкторов</p>
             <div class="hero__actions reveal">
-              <a class="btn btn--dark" href="#projects">Смотреть проекты <span aria-hidden="true">↓</span></a>
+              <a class="btn btn--primary" href="#projects">Смотреть проекты <span aria-hidden="true">↓</span></a>
               <a class="btn btn--ghost" href="https://github.com/fpvboy6757465" target="_blank" rel="noopener noreferrer">Мой GitHub ↗</a>
             </div>
             <dl class="hero__stats reveal" aria-label="Ключевые цифры">
@@ -73,6 +77,15 @@
           </div>
 
           <div class="hero__visual reveal" aria-label="Превью проектов" role="img" data-tilt>
+            <div class="orbits" aria-hidden="true">
+              <span class="orbits__ring orbits__ring--one"></span>
+              <span class="orbits__ring orbits__ring--two"></span>
+              <span class="orbits__ring orbits__ring--three"></span>
+              <span class="orbits__core"></span>
+              <span class="orbits__sat orbits__sat--one"></span>
+              <span class="orbits__sat orbits__sat--two"></span>
+              <span class="orbits__sat orbits__sat--three"></span>
+            </div>
             <figure class="float-card float-card--back">
               <img src="./assets/shots/pulse-feed.png" alt="" width="1440" height="1720" />
             </figure>
@@ -85,6 +98,10 @@
             <span class="float-tag float-tag--one" aria-hidden="true">offline-first</span>
             <span class="float-tag float-tag--two" aria-hidden="true">Kotlin · TDLib</span>
           </div>
+        </div>
+        <div class="wrap hero__scroll" aria-hidden="true">
+          <span>листай вниз</span>
+          <i></i>
         </div>
       </section>
 
@@ -111,7 +128,7 @@
             <h2 id="approach-title">Как я подхожу к пет-проектам</h2>
           </div>
           <div class="cards-3">
-            <article class="principle reveal">
+            <article class="principle spot reveal">
               <span class="principle__num">01</span>
               <h3>Делаю то, чем буду пользоваться</h3>
               <p>
@@ -121,7 +138,7 @@
                 Фичи выбирал под конкретный сценарий.
               </p>
             </article>
-            <article class="principle reveal">
+            <article class="principle spot reveal">
               <span class="principle__num">02</span>
               <h3>Логику можно проверить без браузера</h3>
               <p>
@@ -130,7 +147,7 @@
                 миллисекунды и при желании могу перенести в другой проект.
               </p>
             </article>
-            <article class="principle reveal">
+            <article class="principle spot reveal">
               <span class="principle__num">03</span>
               <h3>Довожу до состояния «можно запустить»</h3>
               <p>
@@ -152,7 +169,7 @@
           </div>
 
           <!-- FinTrack -->
-          <article class="project project--fin reveal" aria-labelledby="fin-title">
+          <article class="project spot reveal" aria-labelledby="fin-title">
             <div class="project__info">
               <div class="project__topline">
                 <span class="tag tag--fin">PWA · Offline-first</span>
@@ -162,13 +179,14 @@
               <p class="project__tagline">Трекер денег, который сам считает, сколько у меня осталось.</p>
               <p class="project__desc">
                 PWA для учёта доходов и расходов: итоги месяца, график за полгода,
-                диаграмма категорий, бюджет 50/30/20 и короткие выводы по цифрам. Всё
-                хранится в браузере. После первого визита открывается без сети — можно
-                записать трату в метро или в самолёте.
+                диаграмма категорий, бюджет 50/30/20 и короткие выводы по цифрам. На
+                старте — ноль на счету и пустой журнал: демо за 6 месяцев можно
+                включить одной кнопкой. Всё хранится в браузере. После первого визита
+                открывается без сети — можно записать трату в метро или в самолёте.
               </p>
               <ul class="project__points">
                 <li>37 unit/компонентных тестов и 4 E2E-сценария, включая офлайн-перезагрузку</li>
-                <li>Демо-данные за 6 месяцев; поиск, фильтр и удаление операций</li>
+                <li>Старт с 0 ₽; демо-данные за 6 месяцев — по желанию; поиск, фильтр и удаление операций</li>
                 <li>Нет бэкенда, аккаунтов и хостинга — данные не уходят с устройства</li>
               </ul>
               <ul class="chips" aria-label="Стек FinTrack">
@@ -181,11 +199,11 @@
                 <li>Docker · nginx</li>
               </ul>
               <div class="project__links">
-                <a class="btn btn--fin" href="https://fpvboy6757465.github.io/fintrack/" target="_blank" rel="noopener noreferrer">Открыть FinTrack ↗</a>
-                <a class="btn btn--ghost-dark" href="https://github.com/fpvboy6757465/fintrack" target="_blank" rel="noopener noreferrer">Код на GitHub</a>
+                <a class="btn btn--primary" href="https://fpvboy6757465.github.io/fintrack/" target="_blank" rel="noopener noreferrer">Открыть FinTrack ↗</a>
+                <a class="btn btn--ghost" href="https://github.com/fpvboy6757465/fintrack" target="_blank" rel="noopener noreferrer">Код на GitHub</a>
               </div>
             </div>
-            <div class="gallery project__media project__media--fin reveal" data-gallery>
+            <div class="gallery project__media reveal" data-gallery>
               <figure class="gallery__stage">
                 <img
                   src="./assets/shots/fintrack-dashboard.png"
@@ -219,7 +237,7 @@
           </article>
 
           <!-- Pulse -->
-          <article class="project project--pulse reveal" aria-labelledby="pulse-title">
+          <article class="project project--flip spot reveal" aria-labelledby="pulse-title">
             <div class="project__info">
               <div class="project__topline">
                 <span class="tag tag--pulse">Клиент публичного API</span>
@@ -238,7 +256,7 @@
                 <li>ID лент кэшируются на 5 минут, истории — на 30; догрузка до 4 запросов параллельно</li>
                 <li>Закладки и оболочка PWA работают офлайн, API-ключи не нужны</li>
               </ul>
-              <ul class="chips chips--dark" aria-label="Стек Pulse">
+              <ul class="chips" aria-label="Стек Pulse">
                 <li>React 19</li>
                 <li>TypeScript 6</li>
                 <li>Vite 8</li>
@@ -248,11 +266,11 @@
                 <li>Docker · nginx</li>
               </ul>
               <div class="project__links">
-                <a class="btn btn--pulse" href="https://fpvboy6757465.github.io/pulse-hn/" target="_blank" rel="noopener noreferrer">Открыть Pulse ↗</a>
-                <a class="btn btn--ghost-light" href="https://github.com/fpvboy6757465/pulse-hn" target="_blank" rel="noopener noreferrer">Код на GitHub</a>
+                <a class="btn btn--primary" href="https://fpvboy6757465.github.io/pulse-hn/" target="_blank" rel="noopener noreferrer">Открыть Pulse ↗</a>
+                <a class="btn btn--ghost" href="https://github.com/fpvboy6757465/pulse-hn" target="_blank" rel="noopener noreferrer">Код на GitHub</a>
               </div>
             </div>
-            <div class="gallery gallery--dark project__media project__media--pulse reveal" data-gallery>
+            <div class="gallery project__media reveal" data-gallery>
               <figure class="gallery__stage">
                 <img
                   src="./assets/shots/pulse-feed.png"
@@ -282,7 +300,7 @@
           </article>
 
           <!-- tgmod -->
-          <article class="project project--tgmod reveal" aria-labelledby="tg-title">
+          <article class="project spot reveal" aria-labelledby="tg-title">
             <div class="project__info">
               <div class="project__topline">
                 <span class="tag tag--tgmod">Kotlin/JVM · TDLib</span>
@@ -302,7 +320,7 @@
                 <li>ktlint и GitHub Actions на каждый push; запуск через <code>./gradlew :app:run</code></li>
                 <li>Пример мода и разбор, как написать свой, — в README</li>
               </ul>
-              <ul class="chips chips--night" aria-label="Стек tgmod">
+              <ul class="chips" aria-label="Стек tgmod">
                 <li>Kotlin</li>
                 <li>JVM 21</li>
                 <li>JNA</li>
@@ -313,11 +331,15 @@
                 <li>ktlint</li>
               </ul>
               <div class="project__links">
-                <a class="btn btn--tgmod" href="https://github.com/fpvboy6757465/tgmod" target="_blank" rel="noopener noreferrer">Код и README на GitHub ↗</a>
+                <a class="btn btn--primary" href="https://github.com/fpvboy6757465/tgmod" target="_blank" rel="noopener noreferrer">Код и README на GitHub ↗</a>
               </div>
             </div>
-            <div class="project__media project__media--tgmod reveal">
+            <div class="project__media reveal">
               <figure class="terminal-frame">
+                <div class="terminal-frame__bar" aria-hidden="true">
+                  <i></i><i></i><i></i>
+                  <span>tgmod — demo</span>
+                </div>
                 <img
                   src="./assets/shots/tgmod-demo.png"
                   alt="Демо-сессия tgmod: ввод телефона, загрузка мода hello-world, /ping и ответ pong"
@@ -335,37 +357,37 @@
       <!-- QUALITY -->
       <section class="quality" id="quality" aria-labelledby="quality-title">
         <div class="wrap">
-          <div class="section-head section-head--light reveal">
-            <p class="eyebrow eyebrow--light">Проверки и поставка</p>
+          <div class="section-head reveal">
+            <p class="eyebrow">Проверки и поставка</p>
             <h2 id="quality-title">Что я проверяю в каждом проекте</h2>
           </div>
           <ol class="pipeline">
-            <li class="pipeline__step reveal">
+            <li class="pipeline__step spot reveal">
               <span class="pipeline__num">01</span>
               <h3>Домен</h3>
               <p>Чистые функции без фреймворка: аналитика, разбор ответов API, форматирование.</p>
             </li>
-            <li class="pipeline__step reveal">
+            <li class="pipeline__step spot reveal">
               <span class="pipeline__num">02</span>
               <h3>Данные</h3>
               <p>Проверка внешних ответов, терпимость к битому хранилищу, кэш и отмена запросов.</p>
             </li>
-            <li class="pipeline__step reveal">
+            <li class="pipeline__step spot reveal">
               <span class="pipeline__num">03</span>
               <h3>Интерфейс</h3>
               <p>Адаптив под телефон, работа с клавиатуры, ARIA-состояния, понятные пустые и ошибочные экраны.</p>
             </li>
-            <li class="pipeline__step reveal">
+            <li class="pipeline__step spot reveal">
               <span class="pipeline__num">04</span>
               <h3>Тесты</h3>
               <p>Vitest и JUnit для логики и компонентов, Playwright для сценариев, демо-сессия для tgmod.</p>
             </li>
-            <li class="pipeline__step reveal">
+            <li class="pipeline__step spot reveal">
               <span class="pipeline__num">05</span>
               <h3>CI</h3>
               <p>GitHub Actions на каждый push: линтер, типы, тесты, отчёт E2E и деплой на Pages.</p>
             </li>
-            <li class="pipeline__step reveal">
+            <li class="pipeline__step spot reveal">
               <span class="pipeline__num">06</span>
               <h3>Поставка</h3>
               <p>Docker + nginx для веба, installDist для JVM, README с командой запуска.</p>
@@ -373,7 +395,7 @@
           </ol>
 
           <div class="quality__grid">
-            <div class="quality__card reveal">
+            <div class="quality__card spot reveal">
               <h3>Что проверяется автоматически</h3>
               <ul class="checklist">
                 <li>ESLint и <code>tsc --noEmit</code> / ktlint на каждом push</li>
@@ -382,7 +404,7 @@
                 <li>Production-сборка Vite; Docker-образы в CI не собираются</li>
               </ul>
             </div>
-            <div class="quality__card reveal">
+            <div class="quality__card spot reveal">
               <h3>Что честно не сделано</h3>
               <ul class="checklist checklist--muted">
                 <li>Нет синхронизации между устройствами и аккаунтов — данные живут в одном браузере</li>
@@ -413,7 +435,7 @@
             </p>
           </div>
           <div class="contact__actions">
-            <a class="btn btn--dark" href="https://github.com/fpvboy6757465" target="_blank" rel="noopener noreferrer">Профиль на GitHub ↗</a>
+            <a class="btn btn--primary" href="https://github.com/fpvboy6757465" target="_blank" rel="noopener noreferrer">Профиль на GitHub ↗</a>
             <a class="btn btn--ghost" href="#projects">Вернуться к проектам ↑</a>
           </div>
         </div>
@@ -422,7 +444,7 @@
 
     <footer class="site-footer">
       <div class="wrap site-footer__inner">
-        <span>© 2026 source.</span>
+        <span>© 2026 fpv boy</span>
         <span>Один HTML, один CSS, один JS. Без фреймворков, сборки и внешних CDN.</span>
       </div>
     </footer>
