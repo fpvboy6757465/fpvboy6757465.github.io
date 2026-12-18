@@ -6,7 +6,7 @@
     <meta name="theme-color" content="#05060f" />
     <meta
       name="description"
-      content="Пет-проекты, которые я довёл до рабочего состояния: FinTrack — трекер денег, Pulse — читалка Hacker News, CRM для отдела продаж, DaFit Mod для фитнес-браслета и tgmod — консольный клиент Telegram на Kotlin/TDLib."
+      content="Пет-проекты, которые я довёл до рабочего состояния: FinTrack — трекер денег, Pulse — читалка Hacker News, CRM для отдела продаж, DaFit Mod для фитнес-браслета и tgmod — десктопный клиент Telegram на Kotlin/TDLib."
     />
     <title>fpv boy — пет-проекты: FinTrack, Pulse, CRM, DaFit Mod, tgmod</title>
     <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
@@ -50,7 +50,7 @@
             <p class="hero__lead reveal">
               Здесь пять пет-проектов: трекер денег FinTrack, читалка Hacker News
               Pulse, мини-CRM для отдела продаж, мод DaFit для фитнес-браслета и
-              консольный клиент Telegram tgmod. FinTrack, Pulse и CRM открываются в
+              tgmod — клиент Telegram на Kotlin/TDLib. FinTrack, Pulse и CRM открываются в
               браузере и собираются как нативные Kotlin Multiplatform приложения;
               DaFit Mod ставится готовым APK, tgmod собирается из исходников.
             </p>
@@ -425,18 +425,20 @@
                 <span class="project__index">05 / 05</span>
               </div>
               <h3 id="tg-title">tgmod</h3>
-              <p class="project__tagline">Консольный Telegram-клиент, который расширяется jar-модами без пересборки.</p>
+              <p class="project__tagline">Telegram-клиент на Kotlin/TDLib с десктопным GUI, темами и jar-модами без пересборки.</p>
               <p class="project__desc">
-                Клиент на Kotlin/JVM поверх нативного JSON API TDLib через JNA: вход по
-                номеру и коду, события чатов и подключаемые моды. Мод — отдельный jar;
-                ядро грузит его через <code>URLClassLoader</code> и передаёт события.
-                <code>example-mod</code> отвечает <code>pong</code> на <code>/ping</code>,
-                и ради этого не пришлось трогать основной код.
+                Десктопный клиент на Kotlin/JVM поверх нативного JSON API TDLib через JNA:
+                вход по номеру и коду, список чатов, история и отправка сообщений. В GUI
+                четыре готовые темы (по умолчанию Groove Box), переключатель ID
+                (<code>chat_id</code>, <code>user_id</code>, <code>message_id</code>) и экран
+                «Удалённые» с копиями сообщений, загруженных в сессию. Моды — отдельные jar:
+                ядро грузит их через <code>URLClassLoader</code>, а <code>example-mod</code>
+                отвечает <code>pong</code> на <code>/ping</code>.
               </p>
               <ul class="project__points">
-                <li>TDLib 1.8.72, Gradle 8.14, JDK 21; 6 тестов на JUnit 5 и MockK</li>
-                <li>ktlint и GitHub Actions на каждый push; запуск через <code>./gradlew :app:run</code></li>
-                <li>Пример мода и разбор, как написать свой, — в README</li>
+                <li>TDLib 1.8.72, Compose Desktop 1.12, Gradle 8.14, JDK 21; 15 тестов на JUnit 5 и MockK</li>
+                <li>ktlint и GitHub Actions на каждый push; GUI через <code>./gradlew :app:run</code>, консоль — с флагом <code>--console</code></li>
+                <li>Это десктопный TDLib-клиент, а не Android-форк; удалённые копии живут в памяти сессии</li>
               </ul>
               <ul class="chips" aria-label="Стек tgmod">
                 <li>Kotlin</li>
@@ -460,7 +462,7 @@
                 </div>
                 <img
                   src="./assets/shots/tgmod-demo.png"
-                  alt="Демо-сессия tgmod: ввод телефона, загрузка мода hello-world, /ping и ответ pong"
+                  alt="Демо-сессия tgmod в палитре Groove Box: ввод телефона, загрузка мода hello-world, /ping и ответ pong"
                   width="1280"
                   height="620"
                   loading="lazy"
@@ -585,7 +587,7 @@
               <ul class="checklist checklist--muted">
                 <li>Нет синхронизации между устройствами и аккаунтов — данные живут в одном браузере</li>
                 <li>Иконки PWA 192/512 px и публикация в стор — в планах</li>
-                <li>У tgmod только консоль, GUI ещё не делал</li>
+                <li>tgmod — десктопный TDLib-клиент, а не Android-форк; GUI проверен сборкой и тестами логики, но не вживую без дисплея</li>
               </ul>
             </div>
           </div>
