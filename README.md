@@ -3,7 +3,7 @@
 Одностраничник с моими пет-проектами: **FinTrack** (трекер денег, который
 работает офлайн), **Pulse** (читалка Hacker News с кэшем и закладками), **CRM**
 (контакты, сделки и задачи), **DaFit Mod** (модификация приложения фитнес-браслета)
-и **tgmod** (консольный Telegram-клиент на Kotlin/JVM с jar-модами). У FinTrack,
+и **tgmod** (десктопный Telegram-клиент на Kotlin/TDLib с темами и jar-модами). У FinTrack,
 Pulse и CRM есть версии на Kotlin Multiplatform.
 
 Живая версия: <https://fpvboy6757465.github.io/>
